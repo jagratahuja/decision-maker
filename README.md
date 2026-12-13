@@ -1,6 +1,6 @@
 # Decision Maker
 
-A browser-based scoring worksheet for comparing up to four options. Enter the same ratings for each option and see how the scoring rule ranks them.
+A browser-based scoring worksheet for comparing up to four options. Rate each option against the same criteria and see how the scoring rule ranks them.
 
 [Open Decision Maker](https://decision-jagratahuja.vercel.app/)
 
@@ -17,7 +17,7 @@ Each criterion is rated from 1 to 5. [The scoring implementation](src/App.tsx) m
 
 ## Run locally
 
-Use Node.js 18 or later and npm. This is a React and TypeScript app built with Vite, Tailwind CSS and Lucide icons.
+Use Node.js 24 and npm 11. This is a React and TypeScript app built with Vite, Tailwind CSS and Lucide icons.
 
 ```bash
 npm ci
